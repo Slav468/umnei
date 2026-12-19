@@ -1,0 +1,71 @@
+<header data-fls-header class="header">
+	<div class="header__container">
+
+		<div class="header__content">
+
+			<include src="@components/custom/logo/logo.html"></include>
+
+			<include src="@components/layout/menu/menu.html"
+				locals='{"active":"[[active]]"}'></include>
+
+			<div class="header-group">
+
+				<div class="header-links">
+
+					<a href=" tel:+74995844424"
+						class="header-links__link header-links__link_phone"
+						data-fls-dynamic=".header .menu__body, 1350, 2">
+						<span>+7 (499) 584-44-24</span>
+					</a>
+
+					<a href="#"
+						class="header-links__link header-links__link_account"
+						data-fls-dynamic=".header .menu__body, 1350, 0">
+						<span>Личный кабинет</span>
+						<span class='icon'>
+							<svg>
+								<use xlink:href=" __spritemap#sprite-user-round">
+								</use>
+							</svg>
+						</span>
+					</a>
+
+					<a href="#"
+						class="header-links__link header-links__link_legal"
+						data-fls-dynamic=".header .menu__body, 1350, 3">
+						<span>Правовая информация</span>
+					</a>
+
+				</div>
+
+				<div class="header-buttons">
+					<button data-fls-button type="button" class="button"
+						data-fls-dynamic=".header .menu, 1350">
+						<span class='button__text'>Оставить заявку</span>
+					</button>
+				</div>
+
+				<div class="header-socials"
+					data-fls-dynamic=".header .menu__body, 1350">
+					<include src="@components/custom/social/social.html">
+					</include>
+				</div>
+
+			</div>
+
+			<div class="header-widget">
+				<div class="header-widget__content">
+					<div class="header-widget__text">
+						День открытых дверей
+					</div>
+
+					<button type="button" class="header-widget__button">
+						Записаться
+					</button>
+				</div>
+			</div>
+
+		</div>
+
+	</div>
+</header>

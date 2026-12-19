@@ -1,0 +1,121 @@
+.checkbox {
+	position: relative;
+	display: inline-block;
+
+	&:not(:last-child) {
+		margin-bottom: 5px;
+	}
+
+	// .checkbox__input
+	&__input {
+		position: absolute;
+		width: 0;
+		height: 0;
+		opacity: 0;
+
+		&:focus-visible + .checkbox__text {
+			outline: 1px solid #000000;
+		}
+
+		&:checked + .checkbox__text::after {
+			transform: scale(1);
+		}
+	}
+
+	// .checkbox__text
+	&__text {
+		position: relative;
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+		cursor: pointer;
+
+		&::before {
+			content: '';
+			flex: 0 0 20px;
+			align-self: flex-start;
+			width: 20px;
+			height: 20px;
+			border: 1px solid #a7a9ac;
+			border-radius: 3px;
+		}
+
+		&::after {
+			content: '';
+			position: absolute;
+			top: 5px;
+			left: 5px;
+			width: 10px;
+			height: 10px;
+			background-color: #7a956b;
+			border-radius: 3px;
+			transition: all 0.3s ease 0s;
+			transform: scale(0);
+		}
+	}
+
+	// Стили для чекбоксов внутри drop
+	.drop & {
+		display: block;
+		margin-bottom: 0;
+		padding: 8px 16px;
+
+		&:last-child {
+			margin-bottom: 0;
+		}
+
+		&__input {
+			&:checked + .checkbox__text::after {
+				position: absolute;
+				top: 4px;
+				left: 7px;
+				width: 6px;
+				height: 10px;
+				background-color: transparent;
+				border: 2px solid #ffffff;
+				border-top: none;
+				border-left: none;
+				border-radius: 0;
+				transform: scale(1);
+				transform: rotate(45deg) scale(1);
+			}
+		}
+
+		&__text {
+			gap: 12px;
+			font-size: 14px;
+			color: #333333;
+			cursor: pointer;
+
+			&::before {
+				content: '';
+				flex: 0 0 20px;
+				align-self: flex-start;
+				width: 20px;
+				height: 20px;
+				background-color: #ffffff;
+				border: 2px solid #d4d4d4;
+				border-radius: 4px;
+				transition: all 0.2s ease 0s;
+			}
+
+			&::after {
+				content: '';
+				position: absolute;
+				display: none;
+				width: 0;
+				height: 0;
+			}
+		}
+
+		&__input:checked + .checkbox__text::before {
+			background-color: #1f4788;
+			border-color: #1f4788;
+		}
+
+		&__input:checked + .checkbox__text::after {
+			content: '';
+			display: block;
+		}
+	}
+}

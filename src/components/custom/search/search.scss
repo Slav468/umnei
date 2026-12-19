@@ -1,0 +1,196 @@
+.search {
+	flex: 1 1 auto;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	width: 100%;
+
+	&-form {
+		position: relative;
+		display: flex;
+		flex-direction: row;
+		justify-content: flex-start;
+		align-items: center;
+		gap: 10px;
+		padding: 6px 16px 6px 8px;
+		background: var(--background-surface-light);
+		border: 1px solid var(--background-surface-black);
+		border-radius: 12px;
+		box-shadow: 0 4px 12px 0 rgba(146, 146, 146, 0.01);
+
+		&__input {
+			font-size: 16px;
+			font-weight: 400;
+			line-height: 1.25;
+			color: var(--background-surface-black);
+			outline: none;
+
+			&::placeholder {
+				transition: opacity 0.3s;
+			}
+
+			&:focus::placeholder {
+				opacity: 0;
+			}
+
+			@media (width <= toEm(768)) {
+				font-size: 16px;
+				font-weight: 400;
+				line-height: 1.25;
+				text-overflow: ellipsis;
+			}
+		}
+	}
+
+	&-chips {
+		display: flex;
+		width: 100%;
+
+		& [data-fls-slider] {
+			display: flex;
+			width: 100%;
+		}
+
+		&__title {
+			font-size: 16px;
+			font-weight: 400;
+			line-height: 1.25;
+			color: var(--icon-primary);
+
+			& span {
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 1.2857;
+				color: var(--background-surface-black);
+			}
+		}
+
+		&__item {
+			display: flex;
+			flex-direction: row;
+			justify-content: flex-start;
+			align-items: center;
+			gap: 4px;
+			padding: 8px 10px;
+			border: 1px solid var(--icon-secondary);
+			border-radius: 100px;
+
+			& .icon {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				width: 16px;
+				height: 16px;
+
+				& svg {
+					width: 10px;
+					height: 10px;
+				}
+			}
+		}
+	}
+
+	//  Выпадающий результат поиска
+	&-dropdown {
+		position: absolute;
+		z-index: 50;
+		top: calc(100% + 0.6rem);
+		left: 0;
+		display: none;
+		width: 100%;
+		border-radius: 0.8rem;
+		visibility: hidden;
+		opacity: 0;
+		transition:
+			display 0.25s ease allow-discrete,
+			opacity 0.25s ease,
+			transform 0.25s ease,
+			visibility 0.25s ease;
+		transform: translateY(-6px);
+
+		&.open {
+			display: flex;
+			visibility: visible;
+			opacity: 1;
+			transform: translateY(0);
+		}
+
+		&__section {
+			display: flex;
+			width: 100%;
+		}
+
+		&__products {
+			overflow: auto;
+			display: flex;
+			flex-direction: column;
+			gap: 0.8rem;
+			width: 100%;
+			max-height: 53rem;
+			scrollbar-width: thin;
+		}
+
+		// Заголовки секций
+		&__title {
+			margin-bottom: 1rem;
+			font-size: 1.6rem;
+			font-weight: 600;
+		}
+
+		// Подсказки
+		&__suggestions {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.8rem;
+		}
+
+		&__suggestion {
+			padding: 0.6rem 1.2rem;
+			background-color: var(--gray-f3, #f3f4f6);
+			border-radius: 0.6rem;
+			cursor: pointer;
+			transition: background-color 0.2s;
+
+			html:not([data-fls-touch]) & {
+				@media (any-hover: hover), (pointer: fine) {
+					&:hover {
+						background-color: var(--gray-e8, #e8e7e6);
+					}
+				}
+			}
+		}
+	}
+}
+
+@starting-style {
+	.search-dropdown {
+		opacity: 0;
+	}
+}
+
+.ui-menu-item-wrapper {
+	padding: 0 !important;
+}
+
+.ui-menu .ui-menu-item-wrapper {
+	list-style: none !important;
+}
+
+.ui-widget.ui-widget-content {
+	border: none !important;
+}
+
+.ui-widget-content {
+	background: none !important;
+}
+
+.ui-menu-item {
+	&:not(:last-child) {
+		margin-block-end: 0.5rem !important;
+	}
+}
+
+.ui-state-active {
+	border: none !important;
+}

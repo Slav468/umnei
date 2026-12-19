@@ -1,0 +1,157 @@
+.button {
+	display: inline-flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 20px;
+
+	@include adaptiveValue('font-size', 16, 14);
+
+	font-weight: 500;
+	line-height: 1.25;
+	background-color: var(--primary-cta, #ffc321);
+	border: 1px solid var(--border-inverse, rgba(60, 87, 128, 0.16));
+	border-radius: 8px;
+	transition: background-color 0.3s ease 0s;
+
+	html:not([data-fls-touch]) & {
+		@media (any-hover: hover), (pointer: fine) {
+			&:hover {
+				background-color: var(--primary-cta-hovered, #ffdd83);
+			}
+		}
+	}
+
+	&:focus {
+		background-color: var(--primary-cta-hovered, #ffdd83);
+	}
+
+	&:active {
+		background-color: var(--primary-cta-hovered, #ffdd83);
+	}
+
+	&[disabled] {
+		background-color: var(--background-back, #f1f3f6);
+		opacity: 0.5;
+		pointer-events: none;
+	}
+
+	&_blue {
+		color: var(--icon-hover-primary, #ffffff);
+		background-color: var(--icon-secondary, #1e447e);
+
+		html:not([data-fls-touch]) & {
+			@media (any-hover: hover), (pointer: fine) {
+				&:hover {
+					background-color: var(--icon-hover-secondary, #84cae8);
+				}
+			}
+		}
+
+		&:focus {
+			background-color: var(--icon-hover-secondary, #84cae8);
+		}
+
+		&:active {
+			background-color: var(--icon-hover-secondary, #84cae8);
+		}
+
+		&[disabled] {
+			color: var(--icon-primary, #2f3239);
+		}
+	}
+
+	&_dark {
+		color: var(--icon-hover-primary, #ffffff);
+		background-color: var(--icon-primary, #2f3239);
+
+		html:not([data-fls-touch]) & {
+			@media (any-hover: hover), (pointer: fine) {
+				&:hover {
+					background-color: var(--background-surface-black, #535353);
+				}
+			}
+		}
+
+		&:focus {
+			background-color: var(--background-surface-black, #535353);
+		}
+
+		&:active {
+			background-color: var(--background-surface-black, #535353);
+		}
+
+		&[disabled] {
+			color: var(--icon-primary, #2f3239);
+		}
+	}
+
+	&_white {
+		background-color: var(--background-surface-light, #ffffff);
+
+		html:not([data-fls-touch]) & {
+			@media (any-hover: hover), (pointer: fine) {
+				&:hover {
+					background-color: var(--background-back, #f1f3f6);
+				}
+			}
+		}
+
+		&:focus {
+			background-color: var(--background-back, #f1f3f6);
+		}
+
+		&:active {
+			background-color: var(--background-back, #f1f3f6);
+		}
+	}
+
+	&_transparent {
+		background-color: transparent;
+		border: none;
+
+		html:not([data-fls-touch]) & {
+			@media (any-hover: hover), (pointer: fine) {
+				&:hover {
+					background-color: transparent;
+				}
+			}
+		}
+
+		&:focus {
+			background-color: transparent;
+		}
+
+		&:active {
+			background-color: transparent;
+		}
+
+		&[disabled] {
+			background-color: transparent;
+		}
+	}
+
+	&_grey {
+		padding: 8px 24px;
+		background: var(--border-inverse);
+		border-radius: 99px;
+
+		& .icon {
+			width: 14px;
+			height: 14px;
+		}
+
+		&:active {
+			background: var(--icon-hover-secondary);
+		}
+
+		html:not([data-fls-touch]) & {
+			@media (any-hover: hover), (pointer: fine) {
+				&:hover {
+					background: var(--icon-hover-secondary);
+				}
+			}
+		}
+	}
+}

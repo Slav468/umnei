@@ -1,0 +1,21 @@
+.social {
+	&__list {
+		display: flex;
+		gap: 6px;
+	}
+
+	// .social__link
+	&__link {
+		display: flex;
+		color: var(--background-surface-light, #ffffff);
+		background-color: var(--icon-secondary, #1e447e);
+		border-radius: 50%;
+
+		& .icon {
+			& svg {
+				width: 12px;
+				height: 12px;
+			}
+		}
+	}
+}
