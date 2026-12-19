@@ -1,0 +1,95 @@
+@font-face { 
+	font-family: "iconfont"; 
+	font-display: swap;
+	src: url("E:/WORK/umnei/src/assets/svgicons/preview/iconfont.woff2?47e2f2dddd169d82927b48bdea86c2b7") format("woff2"); 
+} 
+[class*="--icon-"]::before{
+	font-family: iconfont; 
+}
+	[class*="--icon-vk"]::before { 
+		content: "\f101"; 
+	} 
+	[class*="--icon-user-round"]::before { 
+		content: "\f102"; 
+	} 
+	[class*="--icon-tutorial"]::before { 
+		content: "\f103"; 
+	} 
+	[class*="--icon-tg"]::before { 
+		content: "\f104"; 
+	} 
+	[class*="--icon-plus"]::before { 
+		content: "\f105"; 
+	} 
+	[class*="--icon-phone"]::before { 
+		content: "\f106"; 
+	} 
+	[class*="--icon-notebook"]::before { 
+		content: "\f107"; 
+	} 
+	[class*="--icon-minus"]::before { 
+		content: "\f108"; 
+	} 
+	[class*="--icon-media"]::before { 
+		content: "\f109"; 
+	} 
+	[class*="--icon-max"]::before { 
+		content: "\f10a"; 
+	} 
+	[class*="--icon-loupe"]::before { 
+		content: "\f10b"; 
+	} 
+	[class*="--icon-loader"]::before { 
+		content: "\f10c"; 
+	} 
+	[class*="--icon-images"]::before { 
+		content: "\f10d"; 
+	} 
+	[class*="--icon-globe"]::before { 
+		content: "\f10e"; 
+	} 
+	[class*="--icon-file"]::before { 
+		content: "\f10f"; 
+	} 
+	[class*="--icon-download"]::before { 
+		content: "\f110"; 
+	} 
+	[class*="--icon-close"]::before { 
+		content: "\f111"; 
+	} 
+	[class*="--icon-clock"]::before { 
+		content: "\f112"; 
+	} 
+	[class*="--icon-chevron-up"]::before { 
+		content: "\f113"; 
+	} 
+	[class*="--icon-chevron-right"]::before { 
+		content: "\f114"; 
+	} 
+	[class*="--icon-chevron-left"]::before { 
+		content: "\f115"; 
+	} 
+	[class*="--icon-chevron-down"]::before { 
+		content: "\f116"; 
+	} 
+	[class*="--icon-checked"]::before { 
+		content: "\f117"; 
+	} 
+	[class*="--icon-calendar"]::before { 
+		content: "\f118"; 
+	} 
+	[class*="--icon-bubble"]::before { 
+		content: "\f119"; 
+	} 
+	[class*="--icon-book"]::before { 
+		content: "\f11a"; 
+	} 
+	[class*="--icon-arrow-skew"]::before { 
+		content: "\f11b"; 
+	} 
+	[class*="--icon-arrow-right"]::before { 
+		content: "\f11c"; 
+	} 
+	[class*="--icon-arrow-left"]::before { 
+		content: "\f11d"; 
+	} 

@@ -1,0 +1,77 @@
+[data-fls-slider] {
+	// overflow: hidden;
+	display: flex;
+	width: 100%;
+}
+
+.swiper-wrapper {
+	position: relative;
+	display: flex;
+	box-sizing: content-box;
+	width: 100%;
+	height: 100%;
+}
+
+.swiper-initialized {
+	touch-action: pan-y;
+}
+
+.swiper-vertical {
+	.swiper-wrapper {
+		flex-direction: column;
+	}
+}
+
+.swiper-autoheight {
+	.swiper-wrapper {
+		align-items: flex-start;
+	}
+}
+
+.swiper-initialized {
+	.swiper-slide {
+		flex-shrink: 0;
+
+		// transition-property: transform;
+	}
+}
+
+.swiper-android {
+	.swiper-slide,
+	.swiper-wrapper {
+		transform: translate3d(0, 0, 0);
+	}
+}
+
+.swiper-button-lock {
+}
+
+.swiper-button-disabled {
+	opacity: 0.5;
+	cursor: auto;
+	pointer-events: none;
+}
+
+.swiper-button-lock {
+	visibility: hidden;
+}
+
+.swiper-pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px;
+
+	&-bullet {
+		display: block;
+		width: 12px;
+		height: 12px;
+		background-color: var(--border-inverse);
+		border-radius: 50%;
+		transition: background-color 0.3s ease 0s;
+
+		&-active {
+			background-color: var(--icon-secondary, #1e447e);
+		}
+	}
+}
